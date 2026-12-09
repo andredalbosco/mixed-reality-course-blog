@@ -1,0 +1,20 @@
+baseURL = 'https://andredalbosco.github.io/mixed-reality-course-blog/'
+locale = 'en'
+title = 'Mixed Reality Course Blog'
+theme = 'ananke'
+timeZone = 'Europe/Paris'
+
+[params]
+  description = 'Course blog for Human-Computer Interaction for Mixed Reality at Télécom Paris.'
+  background_color_class = 'bg-dark-green'
+  mainSections = ['lecture-homework', 'lab-work']
+
+[[menus.main]]
+  name = 'Lecture homework'
+  pageRef = '/lecture-homework'
+  weight = 10
+
+[[menus.main]]
+  name = 'Lab work'
+  pageRef = '/lab-work'
+  weight = 20
