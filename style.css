@@ -1,0 +1,40 @@
+:root {
+  color-scheme: light;
+  font: 1rem/1.6 system-ui, sans-serif;
+  color: #172a26;
+  background: #edf4ef;
+}
+body { margin: 0; }
+main {
+  max-width: 62rem;
+  margin: 0 auto;
+  padding: clamp(1.25rem, 5vw, 4rem);
+}
+header {
+  background: #193b33;
+  color: #f5faf3;
+  border-radius: 0.75rem;
+  padding: clamp(1.5rem, 6vw, 5rem);
+}
+.course { margin: 0 0 1.15rem; color: #cae7d7; }
+h1 {
+  margin: 0;
+  font: 500 clamp(2.4rem, 8vw, 5.5rem)/1.02 Georgia, serif;
+  letter-spacing: -0.035em;
+}
+.byline { margin: 1.4rem 0 0; }
+section { margin-top: 2rem; }
+h2 { font-size: 1.45rem; margin-bottom: 0.8rem; }
+.entry-list {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+}
+article {
+  border-top: 0.2rem solid #65957c;
+  background: #f9fcf9;
+  padding: 1.2rem 1.4rem;
+  border-radius: 0.3rem;
+}
+article h3, article p { margin: 0; }
+article p { margin-top: 0.35rem; }
